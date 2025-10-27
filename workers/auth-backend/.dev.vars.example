@@ -1,0 +1,10 @@
+# Local development secrets for Cloudflare Workers
+# Copy this file to .dev.vars and fill in your values
+# NEVER commit .dev.vars to version control
+
+# Generate with: openssl rand -base64 32
+JWT_SECRET=your-jwt-secret-here
+
+# Generate with: openssl rand -base64 32
+# Should match NEXTAUTH_SECRET in Next.js .env.local
+NEXTAUTH_SECRET=your-nextauth-secret-here
